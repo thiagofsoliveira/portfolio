@@ -1,0 +1,11 @@
+Portfólio de Thiago Fernandes
+
+Abra index.html em um navegador. As páginas principais são:
+- sobre-mim.html
+- trabalhos.html
+- dados-e-ia.html
+- habilidades.html
+- contato.html
+
+Os materiais originais estão em arquivos/ e a imagem do logotipo em imagens/.
+As páginas usam estilos.css e abas.js.
